@@ -1,0 +1,7 @@
+# Programa simples de saudação
+
+# Pede o nome do usuário
+nome = input("kayo ")
+
+# Exibe a saudação
+print(f"Olá, {kayo}! Seja bem-vindo(a) ao mundo da programação!")
